@@ -1,0 +1,9 @@
+{
+  "key.categories.modmusic": "ModMusic",
+  "key.modmusic.menu": "Open music menu",
+  "key.modmusic.pause": "Play / Pause",
+  "key.modmusic.next": "Next track",
+  "key.modmusic.prev": "Previous track",
+  "key.modmusic.karaoke": "Toggle karaoke lyrics",
+  "key.modmusic.voice": "Toggle music in voice chat"
+}

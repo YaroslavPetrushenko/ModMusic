@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+# Игроки без мода могут заходить на сервер с модом (мод на сервере нужен только для музыки в войс-чате)
+displayTest="IGNORE_ALL_VERSION"
+authors="ModMusic"
+description='''
+Музыка в Minecraft: Spotify, Яндекс Музыка или любой плеер на ПК, караоке-текст на экране
+и трансляция музыки в Simple Voice Chat отдельным звуком (нужен ModMusic на сервере).
+Music in Minecraft: Spotify, Yandex Music or any PC player, karaoke lyrics overlay and Simple Voice Chat streaming.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="voicechat"
+    type="optional"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"

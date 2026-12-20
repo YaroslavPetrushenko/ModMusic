@@ -1,0 +1,9 @@
+{
+  "key.categories.modmusic": "ModMusic",
+  "key.modmusic.menu": "Открыть меню музыки",
+  "key.modmusic.pause": "Играть / Пауза",
+  "key.modmusic.next": "Следующий трек",
+  "key.modmusic.prev": "Предыдущий трек",
+  "key.modmusic.karaoke": "Вкл/выкл караоке-текст",
+  "key.modmusic.voice": "Вкл/выкл музыку в войс-чате"
+}
