@@ -1,21 +1,22 @@
-MIT License
+SOURCE-AVAILABLE PROPRIETARY LICENSE (ALL RIGHTS RESERVED)
+Version 1.0
 
-Copyright (c) 2026 YaroslavPetrushenko
+Copyright (c) 2026 YaroslavPetrushenko (GitHub: YaroslavPetrushenko; Modrinth: OgonickYT). All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository and all of its source code, documentation, artwork, configuration, and other content (the "Project") are publicly visible for inspection only. The Project is not open source, and no license is granted except as expressly stated below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Viewing. You may view the Project through GitHub, Modrinth, or other official pages operated by the copyright holder.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. No reuse of the Project. Without the copyright holder's prior written permission, you may not copy, reproduce, modify, adapt, translate, merge, publish, distribute, sublicense, sell, rent, lease, lend, or otherwise transfer or exploit the Project or any substantial portion of it, nor create derivative works from it. You may not use the Project's source code, assets, documentation, or other content in another mod, plugin, application, service, dataset, or product, including for training or improving machine-learning models.
+
+3. Official builds. You may download and use official, unmodified compiled builds published by the copyright holder (for example through Modrinth or GitHub Releases) to run on your own Minecraft server or client. This permission does not allow you to redistribute, republish, sell, bundle, or sublicense those builds, to distribute modified builds, or to present them as your own.
+
+4. Notices. You may not remove, obscure, or alter any copyright, attribution, or proprietary notice in the Project or its official builds.
+
+5. Third-party components. Third-party dependencies, libraries, APIs, assets, and other components remain under their own licenses. Nothing in this license grants rights to those components or overrides their licenses. Where the Project includes third-party materials, those materials are governed by their original terms.
+
+6. No warranty. THE PROJECT AND OFFICIAL BUILDS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE PROJECT OR ITS USE.
+
+7. Termination. Any use of the Project that violates this license automatically terminates any permission granted by it. The copyright holder may also pursue any other remedies available by law.
+
+8. Prior releases. Copies of the Project distributed before this license took effect remain under the license that applied to those copies at the time of distribution. This license applies to the current and future versions, except where a separate license is stated.
